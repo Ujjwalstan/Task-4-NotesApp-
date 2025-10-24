@@ -1,7 +1,3 @@
-
-// notesApp.java
-// Simple Notes App using FileWriter and FileReader
-// Author: Student Developer
 // Task 4 - Java Developer Internship
 
 import java.io.FileReader;
